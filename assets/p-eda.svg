@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="190" viewBox="0 0 590 190" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<style></style>
+<defs>
+  <radialGradient id="g1" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#ff9f1c" stop-opacity=".22"/><stop offset="1" stop-color="#ff9f1c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0%" cy="100%" r="70%"><stop offset="0" stop-color="#6b7bff" stop-opacity=".18"/><stop offset="1" stop-color="#6b7bff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".07"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="590" height="190" rx="18"/></clipPath>
+  
+</defs>
+<g clip-path="url(#clip)">
+<rect width="590" height="190" fill="#0a0e1c"/><rect width="590" height="190" fill="url(#dots)"/>
+<rect width="590" height="190" fill="url(#g1)"/><rect width="590" height="190" fill="url(#g2)"/>
+</g>
+<rect x=".5" y=".5" width="589" height="189" rx="18" fill="none" stroke="#ffffff1f"/>
+<text x="28" y="48" fill="#f5f3ee" font-size="22" font-weight="800">EDA: a worked use case</text>
+<text x="28" y="84" fill="#c9cbd6" font-size="15.5">A 7-step exploratory analysis checklist on the</text>
+<text x="28" y="106" fill="#c9cbd6" font-size="15.5">Breast Cancer Wisconsin dataset.</text>
+<rect x="28" y="132" width="39" height="28" rx="14" fill="#ff9f1c14" stroke="#ff9f1c55"/><text x="47" y="151" fill="#ffd27a" font-size="13" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">eda</text>
+<rect x="74.8" y="132" width="69" height="28" rx="14" fill="#ff9f1c14" stroke="#ff9f1c55"/><text x="109" y="151" fill="#ffd27a" font-size="13" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">seaborn</text>
+<rect x="152.0" y="132" width="92" height="28" rx="14" fill="#ff9f1c14" stroke="#ff9f1c55"/><text x="198" y="151" fill="#ffd27a" font-size="13" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">statistics</text>
+<text x="562" y="52" fill="#ff9f1c" font-size="30" font-weight="800" text-anchor="end">7</text><text x="562" y="72" fill="#9aa0b4" font-size="12" text-anchor="end" letter-spacing="1">STEP CHECKLIST</text>
+</svg>

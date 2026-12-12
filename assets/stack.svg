@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<style></style>
+<defs>
+  <radialGradient id="g1" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#ff9f1c" stop-opacity=".22"/><stop offset="1" stop-color="#ff9f1c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0%" cy="100%" r="70%"><stop offset="0" stop-color="#6b7bff" stop-opacity=".18"/><stop offset="1" stop-color="#6b7bff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".07"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath>
+  
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="300" fill="#0a0e1c"/><rect width="1200" height="300" fill="url(#dots)"/>
+<rect width="1200" height="300" fill="url(#g1)"/><rect width="1200" height="300" fill="url(#g2)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#ffffff1f"/>
+<text x="48" y="54" fill="#ff9f1c" font-size="14" font-weight="700" letter-spacing="3">WHAT I WORK WITH</text>
+<rect x="48" y="76" width="264" height="196" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<rect x="48" y="76" width="264" height="4" rx="2" fill="#ff9f1c" fill-opacity="1.00"/>
+<text x="68" y="112" fill="#f5f3ee" font-size="15" font-weight="800" letter-spacing="2">DATA</text>
+<circle cx="72" cy="137" r="3" fill="#ff9f1c"/><text x="84" y="142" fill="#d6d8e2" font-size="16">Python</text>
+<circle cx="72" cy="165" r="3" fill="#ff9f1c"/><text x="84" y="170" fill="#d6d8e2" font-size="16">SQL</text>
+<circle cx="72" cy="193" r="3" fill="#ff9f1c"/><text x="84" y="198" fill="#d6d8e2" font-size="16">Databricks</text>
+<circle cx="72" cy="221" r="3" fill="#ff9f1c"/><text x="84" y="226" fill="#d6d8e2" font-size="16">Analytics engineering</text>
+<circle cx="72" cy="249" r="3" fill="#ff9f1c"/><text x="84" y="254" fill="#d6d8e2" font-size="16">pandas · scikit-learn</text>
+<rect x="328" y="76" width="264" height="196" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<rect x="328" y="76" width="264" height="4" rx="2" fill="#ff9f1c" fill-opacity="0.82"/>
+<text x="348" y="112" fill="#f5f3ee" font-size="15" font-weight="800" letter-spacing="2">AI / LLM</text>
+<circle cx="352" cy="137" r="3" fill="#ff9f1c"/><text x="364" y="142" fill="#d6d8e2" font-size="16">LLM applications</text>
+<circle cx="352" cy="165" r="3" fill="#ff9f1c"/><text x="364" y="170" fill="#d6d8e2" font-size="16">Text-to-SQL</text>
+<circle cx="352" cy="193" r="3" fill="#ff9f1c"/><text x="364" y="198" fill="#d6d8e2" font-size="16">Evals and automated QC</text>
+<circle cx="352" cy="221" r="3" fill="#ff9f1c"/><text x="364" y="226" fill="#d6d8e2" font-size="16">Model routing</text>
+<rect x="608" y="76" width="264" height="196" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<rect x="608" y="76" width="264" height="4" rx="2" fill="#ff9f1c" fill-opacity="0.64"/>
+<text x="628" y="112" fill="#f5f3ee" font-size="15" font-weight="800" letter-spacing="2">AGENTS</text>
+<circle cx="632" cy="137" r="3" fill="#ff9f1c"/><text x="644" y="142" fill="#d6d8e2" font-size="16">Multi-agent orchestration</text>
+<circle cx="632" cy="165" r="3" fill="#ff9f1c"/><text x="644" y="170" fill="#d6d8e2" font-size="16">Claude Code skills</text>
+<circle cx="632" cy="193" r="3" fill="#ff9f1c"/><text x="644" y="198" fill="#d6d8e2" font-size="16">Subagents</text>
+<circle cx="632" cy="221" r="3" fill="#ff9f1c"/><text x="644" y="226" fill="#d6d8e2" font-size="16">Scheduled jobs (cron)</text>
+<rect x="888" y="76" width="264" height="196" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<rect x="888" y="76" width="264" height="4" rx="2" fill="#ff9f1c" fill-opacity="0.46"/>
+<text x="908" y="112" fill="#f5f3ee" font-size="15" font-weight="800" letter-spacing="2">MEDIA + APIs</text>
+<circle cx="912" cy="137" r="3" fill="#ff9f1c"/><text x="924" y="142" fill="#d6d8e2" font-size="16">HyperFrames · three.js</text>
+<circle cx="912" cy="165" r="3" fill="#ff9f1c"/><text x="924" y="170" fill="#d6d8e2" font-size="16">ffmpeg · Whisper</text>
+<circle cx="912" cy="193" r="3" fill="#ff9f1c"/><text x="924" y="198" fill="#d6d8e2" font-size="16">YouTube Data + Analytics</text>
+<circle cx="912" cy="221" r="3" fill="#ff9f1c"/><text x="924" y="226" fill="#d6d8e2" font-size="16">Instagram Graph API</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" font-family="'Segoe UI',Inter,system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<style>.sweep{animation:sweep 9s steps(9) infinite}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(1093.5px)}}</style>
+<defs>
+  <radialGradient id="g1" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#ff9f1c" stop-opacity=".22"/><stop offset="1" stop-color="#ff9f1c" stop-opacity="0"/></radialGradient>
+  <radialGradient id="g2" cx="0%" cy="100%" r="70%"><stop offset="0" stop-color="#6b7bff" stop-opacity=".18"/><stop offset="1" stop-color="#6b7bff" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity=".07"/></pattern>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="clip"><rect width="1200" height="470" rx="18"/></clipPath>
+  
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="470" fill="#0a0e1c"/><rect width="1200" height="470" fill="url(#dots)"/>
+<rect width="1200" height="470" fill="url(#g1)"/><rect width="1200" height="470" fill="url(#g2)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="469" rx="18" fill="none" stroke="#ffffff1f"/>
+<text x="48" y="58" fill="#ff9f1c" font-size="14" font-weight="700" letter-spacing="3">NOW BUILDING</text>
+<text x="48" y="104" fill="#f5f3ee" font-size="34" font-weight="800">A multi-agent system that runs a video channel end to end</text>
+<text x="48" y="140" fill="#c9cbd6" font-size="19">Tested on a real channel for 28 days with no human steps. Research, script, voice, animation,</text>
+<text x="48" y="166" fill="#c9cbd6" font-size="19">QC, scheduled uploads, comment replies and analytics, each run by its own agent.</text>
+<line x1="48" y1="242" x2="1132.0" y2="242" stroke="#ffffff1f" stroke-width="2"/>
+<rect x="48.0" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="62.0" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">01</text>
+<text x="62.0" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Facts</text>
+<circle cx="142.0" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M138.5 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="169.5" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="183.5" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">02</text>
+<text x="183.5" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Script</text>
+<circle cx="263.5" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M260.0 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="291.0" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="305.0" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">03</text>
+<text x="305.0" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Voice</text>
+<circle cx="385.0" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M381.5 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="412.5" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="426.5" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">04</text>
+<text x="426.5" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Art</text>
+<circle cx="506.5" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M503.0 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="534.0" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="548.0" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">05</text>
+<text x="548.0" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Picture</text>
+<circle cx="628.0" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M624.5 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="655.5" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="669.5" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">06</text>
+<text x="669.5" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Sound</text>
+<circle cx="749.5" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M746.0 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="777.0" y="210" width="112" height="64" rx="12" fill="#ff9f1c1f" stroke="#ff9f1c"/>
+<text x="791.0" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">07</text>
+<text x="791.0" y="258" fill="#f5f3ee" font-size="17" font-weight="700">QC</text>
+<circle cx="871.0" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M867.5 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="898.5" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="912.5" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">08</text>
+<text x="912.5" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Package</text>
+<circle cx="992.5" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M989.0 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="1020.0" y="210" width="112" height="64" rx="12" fill="#111629" stroke="#ffffff1f"/>
+<text x="1034.0" y="235" fill="#9aa0b4" font-size="12" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">09</text>
+<text x="1034.0" y="258" fill="#f5f3ee" font-size="17" font-weight="700">Hand-off</text>
+<circle cx="1114.0" cy="230" r="7" fill="#4ade80" fill-opacity=".15" stroke="#4ade80"/><path d="M1110.5 230 l2.5 2.5 l4.5 -5" stroke="#4ade80" stroke-width="1.8" fill="none"/>
+<rect x="48" y="210" width="112" height="64" rx="12" fill="none" stroke="#ffd27a" stroke-width="2" class="sweep"/>
+<text x="48" y="306" fill="#9aa0b4" font-size="14" font-family="ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,Menlo,monospace">each step has a gate · a piece that fails is fixed or its slot moves</text>
+<rect x="48" y="340" width="212" height="96" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<text x="68" y="394" fill="#ff9f1c" font-size="40" font-weight="800">1 + 8</text>
+<text x="68" y="420" fill="#c9cbd6" font-size="15" font-weight="500">orchestrator + agent lanes</text>
+<rect x="275" y="340" width="212" height="96" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<text x="295" y="394" fill="#ff9f1c" font-size="40" font-weight="800">9</text>
+<text x="295" y="420" fill="#c9cbd6" font-size="15" font-weight="500">gated steps per video</text>
+<rect x="502" y="340" width="212" height="96" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<text x="522" y="394" fill="#ff9f1c" font-size="40" font-weight="800">9</text>
+<text x="522" y="420" fill="#c9cbd6" font-size="15" font-weight="500">automated QC checks</text>
+<rect x="729" y="340" width="212" height="96" rx="14" fill="#111629" stroke="#ffffff1f"/>
+<text x="749" y="394" fill="#ff9f1c" font-size="40" font-weight="800">4</text>
+<text x="749" y="420" fill="#c9cbd6" font-size="15" font-weight="500">scheduled jobs, every day</text>
+<rect x="956" y="340" width="212" height="96" rx="14" fill="#ff9f1c" stroke="#ff9f1c"/>
+<text x="976" y="394" fill="#0a0e1c" font-size="40" font-weight="800">0</text>
+<text x="976" y="420" fill="#0a0e1c" font-size="15" font-weight="700">human steps</text>
+</svg>
