@@ -1,6 +1,6 @@
 ## Lokesh Cuttamanchi
 
-Data & AI Engineer in Bengaluru. At work I build data pipelines and AI applications. In my evenings I build multi-agent systems.
+Data & AI Engineer in Bengaluru. At work I build data pipelines and AI applications. As a hobby, I build AI agent systems.
 
 **Building now:** a multi-agent system that runs a video pipeline end to end: research, script, voice, animation, automated QC, scheduled uploads, comment replies and an analytics loop, with no human steps. 1 orchestrator, 8 agent lanes, 9 gated steps.
 
