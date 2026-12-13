@@ -20,15 +20,16 @@
 <circle cx="72" cy="137" r="3" fill="#ff9f1c"/><text x="84" y="142" fill="#d6d8e2" font-size="16">Python</text>
 <circle cx="72" cy="165" r="3" fill="#ff9f1c"/><text x="84" y="170" fill="#d6d8e2" font-size="16">SQL</text>
 <circle cx="72" cy="193" r="3" fill="#ff9f1c"/><text x="84" y="198" fill="#d6d8e2" font-size="16">Databricks</text>
-<circle cx="72" cy="221" r="3" fill="#ff9f1c"/><text x="84" y="226" fill="#d6d8e2" font-size="16">Analytics engineering</text>
-<circle cx="72" cy="249" r="3" fill="#ff9f1c"/><text x="84" y="254" fill="#d6d8e2" font-size="16">pandas · scikit-learn</text>
+<circle cx="72" cy="221" r="3" fill="#ff9f1c"/><text x="84" y="226" fill="#d6d8e2" font-size="16">PostgreSQL</text>
+<circle cx="72" cy="249" r="3" fill="#ff9f1c"/><text x="84" y="254" fill="#d6d8e2" font-size="16">Analytics engineering</text>
 <rect x="328" y="76" width="264" height="196" rx="14" fill="#111629" stroke="#ffffff1f"/>
 <rect x="328" y="76" width="264" height="4" rx="2" fill="#ff9f1c" fill-opacity="0.82"/>
 <text x="348" y="112" fill="#f5f3ee" font-size="15" font-weight="800" letter-spacing="2">AI / LLM</text>
-<circle cx="352" cy="137" r="3" fill="#ff9f1c"/><text x="364" y="142" fill="#d6d8e2" font-size="16">LLM applications</text>
+<circle cx="352" cy="137" r="3" fill="#ff9f1c"/><text x="364" y="142" fill="#d6d8e2" font-size="16">RAG · vector search</text>
 <circle cx="352" cy="165" r="3" fill="#ff9f1c"/><text x="364" y="170" fill="#d6d8e2" font-size="16">Text-to-SQL</text>
-<circle cx="352" cy="193" r="3" fill="#ff9f1c"/><text x="364" y="198" fill="#d6d8e2" font-size="16">Evals and automated QC</text>
-<circle cx="352" cy="221" r="3" fill="#ff9f1c"/><text x="364" y="226" fill="#d6d8e2" font-size="16">Model routing</text>
+<circle cx="352" cy="193" r="3" fill="#ff9f1c"/><text x="364" y="198" fill="#d6d8e2" font-size="16">Databricks Genie · AI functions</text>
+<circle cx="352" cy="221" r="3" fill="#ff9f1c"/><text x="364" y="226" fill="#d6d8e2" font-size="16">Local LLMs (Ollama)</text>
+<circle cx="352" cy="249" r="3" fill="#ff9f1c"/><text x="364" y="254" fill="#d6d8e2" font-size="16">Evals and automated QC</text>
 <rect x="608" y="76" width="264" height="196" rx="14" fill="#111629" stroke="#ffffff1f"/>
 <rect x="608" y="76" width="264" height="4" rx="2" fill="#ff9f1c" fill-opacity="0.64"/>
 <text x="628" y="112" fill="#f5f3ee" font-size="15" font-weight="800" letter-spacing="2">AGENTS</text>
